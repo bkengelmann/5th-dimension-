@@ -1,4 +1,4 @@
-var CACHE = '5th-dimension-v1-op2';
+var CACHE = '5th-dimension-v1-op3';
 var FILES = ['./', 'index.html', 'style.css?v=1', 'app.js?v=1', 'data.js?v=1', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', function(e){
